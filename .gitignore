@@ -1,0 +1,18 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local runtime leaderboard data
+leaderboard.json
+
+# IDE / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

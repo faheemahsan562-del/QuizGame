@@ -1,0 +1,320 @@
+[
+  {
+    "type": "mcq",
+    "category": "Python & OOP",
+    "difficulty": "Easy",
+    "question": "Which OOP pillar allows a subclass to inherit attributes and methods from a parent class?",
+    "options": ["Inheritance", "Encapsulation", "Abstraction", "Serialization"],
+    "answer": "Inheritance",
+    "explanation": "Inheritance lets a child class reuse and extend the attributes and behaviors of a parent class."
+  },
+  {
+    "type": "true_false",
+    "category": "Python & OOP",
+    "difficulty": "Easy",
+    "question": "In Python, the '__init__' method is automatically invoked when a new object is created.",
+    "answer": "True",
+    "explanation": "'__init__' is Python's initializer method called right after a new instance is allocated."
+  },
+  {
+    "type": "mcq",
+    "category": "Python & OOP",
+    "difficulty": "Easy",
+    "question": "Which keyword is used to define a class in Python?",
+    "options": ["class", "def", "struct", "object"],
+    "answer": "class",
+    "explanation": "Python uses the 'class' keyword to declare a new class."
+  },
+  {
+    "type": "short_answer",
+    "category": "Python & OOP",
+    "difficulty": "Medium",
+    "question": "Which built-in Python module is used to define Abstract Base Classes?",
+    "answer": "abc",
+    "aliases": ["abc module", "ABC"],
+    "explanation": "The standard library 'abc' module provides ABC and the @abstractmethod decorator."
+  },
+  {
+    "type": "mcq",
+    "category": "Python & OOP",
+    "difficulty": "Medium",
+    "question": "What does polymorphism mean in Object-Oriented Programming?",
+    "options": [
+      "Objects of different classes can share the same interface with different behaviors",
+      "A class can only have private attributes",
+      "All methods must be static",
+      "Memory is automatically encrypted"
+    ],
+    "answer": "Objects of different classes can share the same interface with different behaviors",
+    "explanation": "Polymorphism allows code to treat instances of different subclasses uniformly through a shared interface."
+  },
+  {
+    "type": "true_false",
+    "category": "Python & OOP",
+    "difficulty": "Medium",
+    "question": "A class decorated with ABC can be instantiated even if it still has unimplemented @abstractmethod methods.",
+    "answer": "False",
+    "explanation": "Python raises a TypeError if you try to instantiate a class with unimplemented abstract methods."
+  },
+  {
+    "type": "mcq",
+    "category": "Python & OOP",
+    "difficulty": "Hard",
+    "question": "Which special method controls the unambiguous string representation useful for debugging?",
+    "options": ["__repr__", "__str__", "__len__", "__hash__"],
+    "answer": "__repr__",
+    "explanation": "'__repr__' is intended to produce an unambiguous representation of an object for developers."
+  },
+  {
+    "type": "mcq",
+    "category": "Python & OOP",
+    "difficulty": "Hard",
+    "question": "Which algorithm does Python 3 use to determine the Method Resolution Order (MRO) in multiple inheritance?",
+    "options": ["C3 Linearization", "Depth-First Only", "Breadth-First Only", "Topological Hash"],
+    "answer": "C3 Linearization",
+    "explanation": "Python 3 uses C3 linearization to compute a consistent and monotonic MRO."
+  },
+  {
+    "type": "short_answer",
+    "category": "Python & OOP",
+    "difficulty": "Hard",
+    "question": "Which decorator turns a method into a managed read-only attribute getter in Python?",
+    "answer": "@property",
+    "aliases": ["property", "property decorator"],
+    "explanation": "The @property decorator enables encapsulation by exposing methods with attribute-access syntax."
+  },
+  {
+    "type": "mcq",
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "What is the chemical symbol for Gold?",
+    "options": ["Au", "Ag", "Gd", "Go"],
+    "answer": "Au",
+    "explanation": "Gold's symbol 'Au' comes from its Latin name, 'aurum'."
+  },
+  {
+    "type": "true_false",
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Light travels faster in a vacuum than sound travels in air.",
+    "answer": "True",
+    "explanation": "Light moves at roughly 299,792 km/s in a vacuum, vastly faster than sound (~343 m/s in air)."
+  },
+  {
+    "type": "short_answer",
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which planet is known as the Red Planet?",
+    "answer": "Mars",
+    "aliases": ["planet mars"],
+    "explanation": "Iron oxide (rust) on the Martian surface gives Mars its reddish appearance."
+  },
+  {
+    "type": "mcq",
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "Which organelle is often called the powerhouse of the cell?",
+    "options": ["Mitochondria", "Ribosome", "Golgi apparatus", "Lysosome"],
+    "answer": "Mitochondria",
+    "explanation": "Mitochondria generate most of a eukaryotic cell's supply of ATP through cellular respiration."
+  },
+  {
+    "type": "true_false",
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "Electrons carry a positive electrical charge.",
+    "answer": "False",
+    "explanation": "Electrons carry a negative charge; protons carry a positive charge."
+  },
+  {
+    "type": "mcq",
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What gas makes up approximately 78% of Earth's atmosphere?",
+    "options": ["Nitrogen", "Oxygen", "Carbon Dioxide", "Argon"],
+    "answer": "Nitrogen",
+    "explanation": "Earth's dry atmosphere is about 78% nitrogen and 21% oxygen."
+  },
+  {
+    "type": "mcq",
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "What is the SI unit of electrical resistance?",
+    "options": ["Ohm", "Watt", "Volt", "Farad"],
+    "answer": "Ohm",
+    "explanation": "Electrical resistance is measured in ohms (symbol Ω), named after Georg Simon Ohm."
+  },
+  {
+    "type": "short_answer",
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "What is the hardest naturally occurring mineral on the Mohs scale?",
+    "answer": "Diamond",
+    "aliases": ["diamonds"],
+    "explanation": "Diamond ranks 10 on the Mohs hardness scale."
+  },
+  {
+    "type": "true_false",
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "At standard atmospheric pressure, pure water reaches its maximum density at 0°C.",
+    "answer": "False",
+    "explanation": "Liquid water reaches its maximum density at approximately 4°C (3.98°C)."
+  },
+  {
+    "type": "mcq",
+    "category": "History & Geography",
+    "difficulty": "Easy",
+    "question": "Which continent is the largest by land area?",
+    "options": ["Asia", "Africa", "North America", "Europe"],
+    "answer": "Asia",
+    "explanation": "Asia covers roughly 44.6 million square kilometers, making it the largest continent."
+  },
+  {
+    "type": "true_false",
+    "category": "History & Geography",
+    "difficulty": "Easy",
+    "question": "The Great Wall of China is located in East Asia.",
+    "answer": "True",
+    "explanation": "The Great Wall spans northern China in East Asia."
+  },
+  {
+    "type": "short_answer",
+    "category": "History & Geography",
+    "difficulty": "Easy",
+    "question": "What is the capital city of France?",
+    "answer": "Paris",
+    "aliases": ["paris, france"],
+    "explanation": "Paris has been the capital of France for centuries."
+  },
+  {
+    "type": "mcq",
+    "category": "History & Geography",
+    "difficulty": "Medium",
+    "question": "In what year did the first Apollo moon landing occur?",
+    "options": ["1969", "1965", "1972", "1959"],
+    "answer": "1969",
+    "explanation": "Apollo 11 landed on the Moon on July 20, 1969."
+  },
+  {
+    "type": "mcq",
+    "category": "History & Geography",
+    "difficulty": "Medium",
+    "question": "Which ocean lies between Europe/Africa and the Americas?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Southern Ocean"],
+    "answer": "Atlantic Ocean",
+    "explanation": "The Atlantic Ocean separates the Americas from Europe and Africa."
+  },
+  {
+    "type": "true_false",
+    "category": "History & Geography",
+    "difficulty": "Medium",
+    "question": "Mount Everest lies on the border between Nepal and Tibet (China).",
+    "answer": "True",
+    "explanation": "The summit ridge of Mount Everest forms part of the border between Nepal and Tibet."
+  },
+  {
+    "type": "mcq",
+    "category": "History & Geography",
+    "difficulty": "Hard",
+    "question": "Which ancient city was famously buried by the eruption of Mount Vesuvius in 79 CE?",
+    "options": ["Pompeii", "Carthage", "Troy", "Babylon"],
+    "answer": "Pompeii",
+    "explanation": "Mount Vesuvius erupted in 79 CE, preserving Pompeii and Herculaneum under volcanic ash."
+  },
+  {
+    "type": "short_answer",
+    "category": "History & Geography",
+    "difficulty": "Hard",
+    "question": "Which desert is the largest hot desert in the world?",
+    "answer": "Sahara",
+    "aliases": ["sahara desert", "the sahara"],
+    "explanation": "The Sahara Desert in North Africa is the largest hot desert on Earth."
+  },
+  {
+    "type": "true_false",
+    "category": "History & Geography",
+    "difficulty": "Hard",
+    "question": "The Magna Carta was signed in the 15th century.",
+    "answer": "False",
+    "explanation": "The Magna Carta was sealed in 1215, which is in the 13th century."
+  },
+  {
+    "type": "mcq",
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "How many days are there in a leap year?",
+    "options": ["366", "365", "364", "367"],
+    "answer": "366",
+    "explanation": "A leap year adds February 29, giving 366 days instead of 365."
+  },
+  {
+    "type": "true_false",
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "There are 7 colors traditionally listed in a rainbow.",
+    "answer": "True",
+    "explanation": "Traditionally listed as red, orange, yellow, green, blue, indigo, and violet (ROYGBIV)."
+  },
+  {
+    "type": "short_answer",
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "How many players from one team are on a standard soccer (football) pitch during play?",
+    "answer": "11",
+    "aliases": ["eleven"],
+    "explanation": "Each soccer team fields 11 players, including the goalkeeper."
+  },
+  {
+    "type": "mcq",
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Leonardo da Vinci", "Michelangelo", "Raphael", "Vincent van Gogh"],
+    "answer": "Leonardo da Vinci",
+    "explanation": "Leonardo da Vinci painted the Mona Lisa in the early 16th century."
+  },
+  {
+    "type": "mcq",
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Which programming language is primarily used to add interactivity inside web browsers?",
+    "options": ["JavaScript", "SQL", "COBOL", "Assembly"],
+    "answer": "JavaScript",
+    "explanation": "JavaScript runs natively in modern web browsers to power interactive interfaces."
+  },
+  {
+    "type": "true_false",
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "A triangle whose three sides all have different lengths is called an equilateral triangle.",
+    "answer": "False",
+    "explanation": "A triangle with all sides of different lengths is called a scalene triangle."
+  },
+  {
+    "type": "mcq",
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which chess piece can only move diagonally?",
+    "options": ["Bishop", "Knight", "Rook", "Pawn"],
+    "answer": "Bishop",
+    "explanation": "A bishop moves diagonally across any number of unobstructed squares."
+  },
+  {
+    "type": "short_answer",
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "What does the acronym 'HTTP' stand for?",
+    "answer": "Hypertext Transfer Protocol",
+    "aliases": ["hyper text transfer protocol"],
+    "explanation": "HTTP is the foundation protocol of data communication on the World Wide Web."
+  },
+  {
+    "type": "true_false",
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "In binary, the decimal number 10 is written as 1010.",
+    "answer": "True",
+    "explanation": "8 + 2 = 10, which corresponds to binary 1010."
+  }
+]
